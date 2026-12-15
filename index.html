@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport"
+        content="width=device-width,initial-scale=1.0">
+        <title>Thamizharasi's Portfolio</title>
+        <style>
+            body{
+                background-color: lightblue;
+                text-align: center;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            h1{
+                color: purple;
+            }
+            h2{
+                color: darkmagenta;
+            }
+            p{
+                color: darkgoldenrod;
+                font-size: 25px;
+            }
+            button{
+                background-color: beige;
+                color:black;
+                padding: 12px 25px;
+                border: none;
+            }
+            .project-card{
+                background-color: whitesmoke;
+                padding:25px;
+                margin:25px;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px gray;
+                border: 2px solid purple;
+                transition: 0.3s;
+            }
+            nav {
+    background-color: purple;
+    padding: 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid purple;
+}
+
+#skills {
+    padding: 40px 20px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    color: purple;
+    padding: 25px;
+    width: 180px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    background: purple;
+    color: white;
+}
+
+#projects {
+    padding: 40px 20px;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    color: purple;
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+    background: purple;
+    color: white;
+}
+
+.project-card span {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contact-links a {
+    display: inline-block;
+    background: purple;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin: 10px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background: #00bcd4;
+    transform: translateY(-5px);
+}
+
+footer {
+    background: purple;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .skill-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .project-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
+
+
+        </style>
+        </head>
+        <body>
+            <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+<img src="profile.jpg.jpeg" alt="My profile photo" class="profile">
+         <h1 id="home">Hi, I'm Thamizharasi Govindaraj</h1>
+            <h2>Electronics and communication engineering student</h2>
+            <p>
+                Welcome to my personal Portfolio!
+                I am interested in technology,programming and electronics.
+            </p>
+            <h2 id="about">About Me</h2>
+            
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>Electronics</h3>
+            <p>Basic Electronics and Circuit Analysis</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Programming Fundamentals</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Git</h3>
+            <p>Version Control</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>VLSI</h3>
+            <p>Digital Design Fundamentals</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Team Management</h3>
+            <p>Team Coordination</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>AI Privacy Gateway</h3>
+            <p>
+                Automatically masks sensitive user data
+                before sending prompts to external AI models.
+            </p>
+            <span>AI | Privacy | Technology</span>
+        </div>
+
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>
+                My first personal website created using
+                HTML and CSS to showcase my skills and projects.
+            </p>
+            <span>HTML | CSS | Web Development</span>
+        </div>
+
+    </div>
+</section>
+
+            <p>I am an ECE student who likes learning new skills.</p>
+            <h2>My goal</h2>
+            <p>To become a skilled Electronics Engineer.</p>
+            
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>I'd love to connect with you!</p>
+
+    <div class="contact-links">
+        <a href="mailto: govindarajthamizharasi@gmail.com">Email Me</a>
+
+        <a href="https://www.linkedin.com/in/thamizharasi-m-g-bb9060378?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+           target="_blank">LinkedIn</a>
+
+        <a href="https://github.com/govindarajthamizharasi-code"
+           target="_blank">GitHub</a>
+    </div>
+</section>
+<footer>
+    <p>© 2026 Thamizharasi Govindaraj</p>
+    <p>Designed with ❤️ using HTML & CSS</p>
+</footer>
+
+
+        </body>
+        </html>
